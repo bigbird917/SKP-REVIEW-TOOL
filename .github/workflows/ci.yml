@@ -1,0 +1,50 @@
+name: ci
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Validate JSON artifacts
+        run: |
+          set -euo pipefail
+          find . -name '*.json' -not -path './.git/*' -print0 | while IFS= read -r -d '' f; do
+            python3 -m json.tool "$f" > /dev/null && echo "OK  $f"
+          done
+
+      - name: Validate markdown artifacts
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import pathlib, sys
+
+          failures = []
+          for p in sorted(pathlib.Path("stage0").glob("*.md")):
+              text = p.read_text(encoding="utf-8")
+              lines = text.splitlines()
+              if not lines or not lines[0].startswith("# "):
+                  failures.append(f"{p}: missing top-level heading")
+              fences = sum(1 for l in lines if l.strip().startswith("```"))
+              if fences % 2 != 0:
+                  failures.append(f"{p}: unbalanced code fences")
+              if "TBD" in text:
+                  failures.append(f"{p}: contains unresolved TBD")
+              print(f"OK  {p}")
+
+          if failures:
+              print("\n".join(failures), file=sys.stderr)
+              sys.exit(1)
+          PY
+
+      - name: Required Stage 0 artifacts present
+        run: |
+          set -euo pipefail
+          for f in stage0/ir_schema.json stage0/messages.md stage0/sync_protocol.md stage0/benchmark_contract.md; do
+            test -f "$f" && echo "OK  $f"
+          done
