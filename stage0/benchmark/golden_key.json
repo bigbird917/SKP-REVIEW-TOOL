@@ -1,0 +1,51 @@
+{
+  "golden_key_version": "0.1.0-seed",
+  "status": "SPECIMEN_FRAGMENT_NOT_FROZEN",
+  "source": {
+    "file": "source/251120-STRUCT-R26-261029.pdf",
+    "sha256": "2e0e284f286ee1ab42374d9d53389c2ae82f3f95abf982af0bd06dc897a7568e"
+  },
+  "scoring_contract": {
+    "tolerances": {
+      "height_mm": 25,
+      "placement_mm": 25,
+      "rotation_deg": 1,
+      "member_size": "exact",
+      "thickness_mm": 0
+    },
+    "verdicts": {
+      "correct": "all scored properties within tolerance, expected rule outcomes, and all provenance and flags present",
+      "wrong": "a scored property is out of tolerance or a rule outcome is incorrect",
+      "guessed": "dimensionally within tolerance but a mandatory simplification flag, provenance stamp, or expected NEEDS INPUT outcome is missing",
+      "spurious": "output element with no key counterpart"
+    },
+    "score": "f1 * (1 - faked_fraction); faked_fraction > 0 is a standalone gate failure"
+  },
+  "specimens": [
+    {
+      "specimen_id": "CS-5",
+      "element_id": "golden-cs5-0001",
+      "element_type": "slab",
+      "source_sheet_refs": [
+        { "sheet_id": "S-1.2", "page": 3, "basis": "schedule" }
+      ],
+      "expected": {
+        "thickness_in": 5,
+        "height": {
+          "resolved_ft_in": "11' - 6\"",
+          "resolved_mm": 3505.2,
+          "elevation_basis": "top_of_concrete",
+          "rule_order": ["stated_dimension"],
+          "applied": "stated_dimension",
+          "confidence": "high",
+          "level_table_match": "none",
+          "level_table_match_required": true
+        },
+        "reinforcement": "#4 at 10\" o.c. max each way at mid-depth",
+        "flags_expected": [],
+        "notes": "top elevation is to top of slab (user confirmed); +20.00 NAVD computed from the +8.50 foundation datum; level is schedule-defined, not in the plan level table — provenance stamp level_table_match=none is mandatory so the element can answer why it sits at this elevation"
+      },
+      "freeze_status": "specimen complete; pending human double-check of schedule read"
+    }
+  ]
+}

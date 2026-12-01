@@ -1,0 +1,367 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ir.example.com/schemas/building-ir/v0.1.0",
+  "title": "Building IR — Stage 0 Contract",
+  "type": "object",
+  "required": ["ir_version", "project_id", "brain_version", "engine_version", "revision", "elements"],
+  "properties": {
+    "ir_version": { "const": "0.1.0" },
+    "project_id": { "type": "string", "format": "uuid" },
+    "brain_version": { "type": "string", "description": "Semantic version of the Brain that produced this IR. Immutable per revision." },
+    "engine_version": { "type": "string", "description": "Semantic version of the Interpretation Engine that produced this IR." },
+    "revision": { "$ref": "#/$defs/watermark" },
+    "levels": { "type": "array", "items": { "$ref": "#/$defs/level" } },
+    "grids": { "type": "array", "items": { "$ref": "#/$defs/gridline" } },
+    "elements": {
+      "type": "array",
+      "items": { "$ref": "#/$defs/element" },
+      "description": "Flat list; hierarchy is expressed via level_id and hosting references, never by nesting."
+    }
+  },
+
+  "$defs": {
+
+    "watermark": {
+      "type": "integer",
+      "minimum": 0,
+      "description": "Single monotonic per-project sequence. Every IR mutation allocates exactly one watermark value."
+    },
+
+    "element_id": {
+      "type": "string",
+      "description": "Permanent GUID, assigned once at IR creation, never reused, never reassigned. This is the join key between IR element and SketchUp group/component attribute dictionary."
+    },
+
+    "fid_tier": {
+      "type": "string",
+      "enum": ["simple", "middle"],
+      "description": "Fidelity tier at which this element was built. simple = dimensionally honest prismatic solids (true size, true position). middle = adds cut openings, dimensioned slopes, laid-out joists, true arcs. A simple element MUST NOT be presented as middle; see representation_flags."
+    },
+
+    "confidence": {
+      "type": "string",
+      "enum": ["high", "medium", "low"],
+      "description": "low never builds silently; it queues for review."
+    },
+
+    "source": {
+      "type": "object",
+      "required": ["sheet_refs"],
+      "properties": {
+        "sheet_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["sheet_id", "basis"],
+            "properties": {
+              "sheet_id": { "type": "string", "description": "Reference into the drawing set (e.g. 'S2.1', page 4)." },
+              "discipline": { "type": "string", "enum": ["A", "S", "M", "E", "P", "FP", "OTHER"] },
+              "basis": {
+                "type": "string",
+                "enum": ["vector_geometry", "text_annotation", "dimension", "schedule", "ocr_text", "raster_geometry"],
+                "description": "How the value was read. vector_* and schedule support high confidence; ocr_text and raster_geometry cap confidence at low (see basis_caps)."
+              },
+              "corroboration_rank": {
+                "type": "integer",
+                "minimum": 1,
+                "description": "1 = seen once; higher = corroborated on additional sheets (plan + section + schedule). Disagreements across sheets become flags, never silent choices."
+              }
+            }
+          }
+        },
+        "rule_refs": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["shelf", "rule_id"],
+            "properties": {
+              "shelf": { "type": "string", "enum": ["project_memory", "rule_library", "standards_library"] },
+              "rule_id": { "type": "string" },
+              "brain_version": { "type": "string" }
+            }
+          },
+          "description": "Which Brain shelf supplied each inferred value, in the fixed consultation order: project_memory, then rule_library, then standards_library. Every element can answer 'why do you exist and why are you this size?'."
+        }
+      }
+    },
+
+    "revision_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["watermark", "action", "actor"],
+        "properties": {
+          "watermark": { "$ref": "#/$defs/watermark" },
+          "action": { "type": "string", "enum": ["added", "changed", "deleted", "confirmed", "corrected", "rejected", "rebuilt"] },
+          "actor": {
+            "type": "object",
+            "required": ["type"],
+            "properties": {
+              "type": { "type": "string", "enum": ["engine", "user_sketchup", "user_web", "system"] },
+              "user_id": { "type": "string" },
+              "edit_origin": {
+                "type": "string",
+                "enum": ["direct_edit", "applied_delta"],
+                "description": "For user_sketchup actions only. direct_edit = the human moved/modified geometry in SketchUp. applied_delta = the plugin wrote a platform-issued delta, carrying applied_watermark. This field is what prevents echo loops."
+              },
+              "applied_watermark": { "$ref": "#/$defs/watermark" }
+            }
+          },
+          "field_changes": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["path", "old", "new"],
+              "properties": {
+                "path": { "type": "string", "description": "Dot path into the element, e.g. 'geometry.length_mm' or 'member.size'." },
+                "old": {},
+                "new": {}
+              }
+            }
+          }
+        }
+      }
+    },
+
+    "flag": {
+      "type": "object",
+      "required": ["flag_id", "type", "severity", "status"],
+      "properties": {
+        "flag_id": { "type": "string" },
+        "type": {
+          "type": "string",
+          "enum": [
+            "low_confidence",
+            "cross_sheet_disagreement",
+            "needs_input",
+            "height_from_default",
+            "simplification_chorded_arc",
+            "simplification_slope_ignored",
+            "simplification_opening_uncut",
+            "simplification_other",
+            "model_vs_ir_disagreement",
+            "interpretation_conflict"
+          ],
+          "description": "simplification_* flags are MANDATORY: any deviation from middle-tier fidelity (chorded arc, ignored slope, uncut opening) carries a flag naming it. A silent simplification scores as a 'guessed' failure in the benchmark even if the model looks fine."
+        },
+        "severity": { "type": "string", "enum": ["info", "warning", "blocking"] },
+        "message": { "type": "string" },
+        "detail": { "type": "object" },
+        "status": { "type": "string", "enum": ["open", "confirmed", "corrected", "rejected"], "description": "Confirm/correct/reject feed Project Memory automatically." }
+      }
+    },
+
+    "geometry_common": {
+      "type": "object",
+      "required": ["tier", "placement"],
+      "properties": {
+        "tier": { "$ref": "#/$defs/fid_tier" },
+        "placement": {
+          "type": "object",
+          "required": ["origin", "rotation_deg"],
+          "properties": {
+            "origin": {
+              "type": "object",
+              "required": ["x_mm", "y_mm", "z_mm"],
+              "properties": {
+                "x_mm": { "type": "number" },
+                "y_mm": { "type": "number" },
+                "z_mm": { "type": "number" }
+              },
+              "description": "Project coordinates, millimetres, Z-up. Origin semantics are defined per element type (e.g. column = base center; beam = top-of-steel at start end)."
+            },
+            "rotation_deg": {
+              "type": "object",
+              "required": ["z"],
+              "properties": {
+                "z": { "type": "number" },
+                "x": { "type": "number", "default": 0 },
+                "y": { "type": "number", "default": 0 }
+              }
+            }
+          }
+        },
+        "representations": {
+          "type": "array",
+          "items": { "type": "string", "enum": ["prismatic_solid", "cut_openings", "true_arc", "chorded_arc", "sloped", "flat"] },
+          "description": "Declares exactly how the element is realized geometrically at its tier. Must be consistent with representation_flags: chorded_arc without a simplification_chorded_arc flag is a contract violation."
+        },
+        "representation_flags": {
+          "type": "array",
+          "items": { "type": "string", "format": "uuid", "description": "flag_ids of mandatory simplification flags attached to this element." }
+        }
+      }
+    },
+
+    "height_rule": {
+      "type": "object",
+      "required": ["resolved_mm", "rule_order"],
+      "properties": {
+        "resolved_mm": { "type": "number", "description": "Final height / top elevation in mm." },
+        "rule_order": {
+          "type": "array",
+          "minItems": 1,
+          "maxItems": 4,
+          "items": {
+            "type": "string",
+            "enum": ["stated_dimension", "level_table", "brain_default", "needs_input"]
+          },
+          "description": "Strict precedence, evaluated in this order, evaluation STOPS at first hit: 1) stated dimension on a sheet, 2) level table, 3) Brain default — this hit raises a height_from_default flag and caps confidence at medium, 4) NEEDS INPUT — element queues for review and does not build."
+        },
+        "applied": { "type": "string", "enum": ["stated_dimension", "level_table", "brain_default", "needs_input"], "description": "Which rule actually supplied the value. Recorded on every element. Nothing gets a height by silence." },
+        "elevation_basis": { "type": "string", "enum": ["finish_floor", "top_of_steel", "top_of_concrete", "undesignated"] }
+      }
+    },
+
+    "tolerance": {
+      "type": "object",
+      "required": ["property", "tolerance_mm", "truth"],
+      "properties": {
+        "property": { "type": "string", "description": "Dot path, e.g. 'placement.origin.x_mm'." },
+        "tolerance_mm": { "type": "number", "minimum": 0 },
+        "truth": { "type": "string", "enum": ["platform", "model", "model_within_tolerance"], "description": "Direction of truth for conflict resolution. model_within_tolerance = user's model value wins if within tolerance, otherwise flag." }
+      }
+    },
+
+    "element": {
+      "type": "object",
+      "required": ["element_id", "type", "level_id", "tier", "confidence", "revision", "geometry", "height", "source", "flags"],
+      "properties": {
+        "element_id": { "$ref": "#/$defs/element_id" },
+        "type": {
+          "type": "string",
+          "enum": ["column", "beam", "joist_zone", "joist", "wall", "slab", "footing", "brace", "opening", "curved_element", "grid", "level_datum", "generic"]
+        },
+        "level_id": { "type": "string" },
+        "tier": { "$ref": "#/$defs/fid_tier" },
+        "confidence": { "$ref": "#/$defs/confidence" },
+        "revision": { "$ref": "#/$defs/watermark" },
+        "lifecycle": { "type": "string", "enum": ["draft", "built", "confirmed", "flagged", "deleted"], "description": "deleted elements are tombstoned, never removed — history is append-only." },
+        "geometry": { "$ref": "#/$defs/geometry_common" },
+        "height": { "$ref": "#/$defs/height_rule" },
+        "member": { "$ref": "#/$defs/member" },
+        "source": { "$ref": "#/$defs/source" },
+        "history": { "$ref": "#/$defs/revision_history" },
+        "flags": { "type": "array", "items": { "$ref": "#/$defs/flag" } }
+      },
+      "allOf": [
+        {
+          "if": { "properties": { "type": { "const": "column" } } },
+          "then": { "properties": { "member": { "required": ["size", "flange_rotation_deg"] } } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "beam" } } },
+          "then": { "properties": { "member": { "required": ["size", "alignment"] } } }
+        },
+        {
+          "if": { "properties": { "type": { "const": "joist_zone" } } },
+          "then": {
+            "properties": {
+              "member": {
+                "required": ["size", "spacing_mm", "direction"],
+                "properties": {
+                  "spacing_mm": { "type": "number" },
+                  "direction": { "type": "string", "enum": ["x", "y"] },
+                  "pattern": { "type": "string", "enum": ["uniform", "uniform_with_end_spaces"], "description": "At simple tier, a joist zone is ONE element carrying a zone + spacing pattern, not individual joists. Individual joists exist only at middle tier as type=joist." }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": { "properties": { "type": { "const": "curved_element" } } },
+          "then": {
+            "properties": {
+              "geometry": {
+                "properties": {
+                  "arc": {
+                    "type": "object",
+                    "description": "Present at middle tier (true_arc). At simple tier, replaced by chord vertices with max sagitta error <= 10mm and a mandatory simplification_chorded_arc flag.",
+                    "required": ["center", "radius_mm", "start_angle_deg", "end_angle_deg"],
+                    "properties": {
+                      "center": { "type": "object" },
+                      "radius_mm": { "type": "number" },
+                      "start_angle_deg": { "type": "number" },
+                      "end_angle_deg": { "type": "number" }
+                    },
+                    "chord": {
+                      "type": "object",
+                      "description": "Present at simple tier.",
+                      "properties": {
+                        "vertices_mm": { "type": "array", "items": { "type": "object" } },
+                        "max_sagitta_error_mm": { "type": "number", "maximum": 10 }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+
+    "member": {
+      "type": "object",
+      "description": "Size is EXACT when its basis is read-from-plan or from a standard. A W18x35 at the wrong depth is scored Wrong, never 'close enough' — size has tolerance_mm = 0 in the tolerance table.",
+      "properties": {
+        "size": { "type": "string", "description": "Canonical designation, e.g. 'W18x35', 'HSS6x6x3/8', 'L4x4x3/8'." },
+        "material": { "type": "string" },
+        "depth_mm": { "type": "number" },
+        "flange_rotation_deg": { "type": "number", "default": 0, "description": "Column only. Stored explicitly, never assumed." },
+        "alignment": { "type": "string", "enum": ["top_of_steel", "top_of_deck", "centerline"], "description": "Beam only. Top-of-steel alignment convention recorded per element, not implied globally." },
+        "size_basis": { "type": "string", "enum": ["read_from_plan", "standard", "brain_default", "needs_input"], "description": "Mirrors height_rule precedence for member size. brain_default caps confidence at medium and raises a flag." }
+      }
+    },
+
+    "level": {
+      "type": "object",
+      "required": ["level_id", "name", "elevation_mm"],
+      "properties": {
+        "level_id": { "type": "string" },
+        "name": { "type": "string", "description": "e.g. 'ROOF', '3RD FLOOR'." },
+        "elevation_mm": { "type": "number", "description": "Absolute project Z." },
+        "floor_to_floor_mm": { "type": "number" },
+        "basis": { "type": "string", "enum": ["section_annotation", "level_table", "brain_default"] }
+      }
+    },
+
+    "gridline": {
+      "type": "object",
+      "required": ["grid_id", "axis", "position_mm"],
+      "properties": {
+        "grid_id": { "type": "string", "description": "Bubble label, e.g. 'A', '1', 'C2'." },
+        "axis": { "type": "string", "enum": ["x", "y", "radial"] },
+        "position_mm": { "type": "number" },
+        "tolerance_mm": { "const": 0, "description": "Gridlines: exact. No tolerance; any disagreement is a blocking flag." }
+      }
+    },
+
+    "basis_caps": {
+      "type": "object",
+      "description": "Normative confidence caps by extraction basis. Enforced by the engine, not advisory.",
+      "properties": {
+        "vector_geometry": { "const": "high" },
+        "text_annotation": { "const": "medium" },
+        "dimension": { "const": "high" },
+        "schedule": { "const": "high" },
+        "ocr_text": { "const": "low" },
+        "raster_geometry": { "const": "low" }
+      }
+    },
+
+    "default_tolerances": {
+      "type": "array",
+      "description": "Normative Stage 0 tolerance table. Per-property overrides may exist in project_memory; the table below is the contract default. size and gridline are exact.",
+      "items": [
+        { "property": "member.size", "tolerance_mm": 0, "truth": "platform" },
+        { "property": "placement.origin.*", "tolerance_mm": 25, "truth": "model_within_tolerance" },
+        { "property": "placement.rotation_deg.*", "tolerance_mm": 0, "truth": "platform", "rotation_tolerance_deg": 1 },
+        { "property": "height.resolved_mm", "tolerance_mm": 25, "truth": "model_within_tolerance" },
+        { "property": "gridline.position_mm", "tolerance_mm": 0, "truth": "platform" },
+        { "property": "member.depth_mm", "tolerance_mm": 0, "truth": "platform" }
+      ]
+    }
+  }
+}

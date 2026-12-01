@@ -1,0 +1,163 @@
+{
+  "golden_set_version": "0.1.0-seed",
+  "status": "EXTRACTED_SCHEDULES_RECONSTRUCTED_PENDING_FINAL_HUMAN_VERIFICATION",
+  "corrections_log": [
+    {
+      "date": "2026-12-01",
+      "corrections": [
+        "column_schedule: removed non-existent mark C1024 (misread of C1824); added missing marks C817 and C1824; added per-mark reinforcement from the schedule table",
+        "member_designators_observed.columns: removed C270, C476, C404 — regex false positives matching ASTM standards (C270 mortar, C476 grout, C404 aggregate) in the S-0.0 general notes, not column callouts",
+        "foundation_schedule: added missing pad mark F48 (48\" x 16\"); CF24 corrected from 'continuous 24\" wide' to STEM 24\" x 16\"",
+        "beam_schedule: removed non-existent bare CB824 (schedule has CB824A only); added missing CB1824 (18\" x 24\"); added per-mark reinforcement",
+        "slab_schedule: added CS-5 from the concrete floor schedule on S-1.2; CS-4/CS-6 descriptions corrected to match schedule notes",
+        "steel: HSS6X8X3 corrected to full designation HSS6X8X3/8",
+        "level_table: fixed FOUNDATION PLAN row field naming (elevation_mm_offset -> elevation_ft)",
+        "slab_schedule (second pass): CS-5 top_elevation_ft corrected from \"0' - 5\"\" (which is the THICKNESS cell) to \"11' - 6\"\"; row reconstructed cell-by-cell from column x-positions and confirmed visually at 3x zoom; CS-4/CS-6 identified as the S-1.1 slab-on-grade schedule vs CS-5 as the S-1.2 elevated-floor schedule; open question recorded on the 11'-6\" datum basis"
+      ]
+    }
+  ],
+  "source": {
+    "file": "source/251120-STRUCT-R26-261029.pdf",
+    "sha256": "2e0e284f286ee1ab42374d9d53389c2ae82f3f95abf982af0bd06dc897a7568e",
+    "pages": 12,
+    "page_size_pts": [2592, 1728],
+    "extraction_basis": "vector",
+    "extraction_tool": "pymupdf 2.2 text + get_drawings, word-position reconstruction for schedule tables"
+  },
+  "project_metadata": {
+    "name": "MIDDLE RIVER RESIDENCE",
+    "address": "2440 NE 25TH PL, FORT LAUDERDALE, FL 33305",
+    "owner": "MATHEW KILLEEN",
+    "architect": "AUSTIN FOX ARCHITECTURE, 1754 E COMMERCIAL BLVD, FORT LAUDERDALE, FL 33334",
+    "structural_engineer": "TBD (blank in title block)",
+    "code_basis": "Florida Building Code (FBC), ACI 318, masonry f'm 2000 psi"
+  },
+  "sheet_index": [
+    { "sheet": "S-0.0", "page": 1, "title": "GENERAL NOTES", "notes": "general + structural notes, roof uplift & wind pressure schedules (C&C)", "verified": "schedule_inventory" },
+    { "sheet": "S-1.1", "page": 2, "title": "FOUNDATION PLAN", "notes": "foundation plan, wall legends, column/slab/foundation schedules", "vector_paths": 93599, "verified": "visual+text" },
+    { "sheet": "S-1.2", "page": 3, "title": "ROOF FRAMING PLAN", "notes": "main roof framing plan, structural beam schedule, concrete floor schedule", "vector_paths": 21724, "verified": "visual+text" },
+    { "sheet": "S-1.3", "page": 4, "title": "UPPER ROOF FRAMING PLAN", "notes": "upper roof framing plan, beam schedule, truss uplift values (Simpson connectors)", "vector_paths": 21331, "verified": "text" },
+    { "sheet": "S-2.0", "page": 5, "title": "DETAILS", "notes": "masonry bond beam, stepped tie beam, monolithic footing details", "verified": "text" },
+    { "sheet": "S-2.1", "page": 6, "title": "DETAILS", "notes": "concrete column detail, tie beam over opening", "verified": "text" },
+    { "sheet": "S-2.2", "page": 7, "title": "DETAILS", "notes": "typical reinforced detail for beams & one-way slabs, truss-to-beam and beam-to-beam connections", "verified": "text" },
+    { "sheet": "S-2.3", "page": 8, "title": "DETAILS", "notes": "steel beam / embed plate / HSS column connection details", "verified": "text" },
+    { "sheet": "S-3.0", "page": 9, "title": "FLOOR PLAN", "notes": "floor plan with level table", "verified": "text" },
+    { "sheet": "S-3.1", "page": 10, "title": "FLOOR PLAN", "notes": "floor plan with level table", "verified": "text" },
+    { "sheet": "S-4.0", "page": 11, "title": "ELEVATIONS", "notes": "north + south elevations", "verified": "visual" },
+    { "sheet": "S-4.1", "page": 12, "title": "ELEVATIONS", "notes": "east + west elevations", "verified": "none" }
+  ],
+  "level_table": {
+    "basis": "stated_dimension_on_plan_sheets",
+    "datum": "NAVD",
+    "levels": [
+      { "name": "FOUNDATION PLAN", "elevation_ft": "0' - 0\"", "navd_ft": 8.50 },
+      { "name": "GARAGE", "elevation_ft": "-2' - 0\"", "navd_ft": 6.50 },
+      { "name": "GRADE", "elevation_ft": "-5' - 6\"", "navd_ft": 3.00 },
+      { "name": "T.O. TRUSS @ GARAGE", "elevation_ft": "9' - 8\"", "navd_ft": 18.17 },
+      { "name": "B.O. TRUSS @ MAIN ROOF", "elevation_ft": "12' - 0\"", "navd_ft": 20.50 },
+      { "name": "T.O. MAIN ROOF FRAME", "elevation_ft": "14' - 6\"", "navd_ft": 23.00 },
+      { "name": "T.O. UPPER ROOF", "elevation_ft": "17' - 11 1/2\"", "navd_ft": 26.46 }
+    ]
+  },
+  "schedules": {
+    "column_schedule": {
+      "source": "S-1.1 page 2, word-position reconstruction",
+      "rows": [
+        { "mark": "C812", "reinf_type": 1, "width_in": 8, "depth_in": 12, "vertical_bars": "(4) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "C816", "reinf_type": 1, "width_in": 8, "depth_in": 16, "vertical_bars": "(4) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "C817", "reinf_type": 2, "width_in": 8, "depth_in": 17, "vertical_bars": "(6) #5", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "C818", "reinf_type": 2, "width_in": 8, "depth_in": 18, "vertical_bars": "(4) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "C826", "reinf_type": 2, "width_in": 8, "depth_in": 26, "vertical_bars": "(6) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "C836", "reinf_type": 3, "width_in": 8, "depth_in": 36, "vertical_bars": "(6) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "C1824", "reinf_type": 3, "width_in": 24, "depth_in": 18, "vertical_bars": "(10) #6", "stirrups": "#3 tie bars at 12\" o.c." }
+      ],
+      "general_notes": [
+        "double ties at 3\" o.c. at top and bottom of each lift",
+        "terminating columns: hook vertical bars 4\" below top of beams, parallel to span",
+        "section may increase up to 3\" per direction for architectural purposes; >3\" adds (2) #5 vertical w/ open ties"
+      ]
+    },
+    "slab_schedule": {
+      "source": "S-1.1 page 2 (STRUCTURAL SLAB SCHEDULE, slab-on-grade) + S-1.2 page 3 (CONCRETE FLOOR SCHEDULE, elevated floor) — CS-5 verified cell-by-cell via column x-positions + 3x visual crop",
+      "rows": [
+        { "mark": "CS-4", "thickness_in": 4, "reinforcement": "<varies>", "notes": "slab on grade, 10 mil vapor barrier", "schedule": "S-1.1" },
+        { "mark": "CS-6", "thickness_in": 6, "reinforcement": "6x6 W1.4xW1.4 W.W.F.", "notes": "slab on grade over treated compacted soil fill (95% modified proctor per ASTM D1557)", "schedule": "S-1.1" },
+        {
+          "mark": "CS-5",
+          "thickness_ft_in": "0' - 5\"",
+          "thickness_in": 5,
+          "top_elevation_ft": "11' - 6\"",
+          "elevation_basis": "top_of_concrete",
+          "elevation_basis_verified": "user confirmation: the 11'-6\" TOP ELEVATION is measured to top of slab",
+          "top_elevation_navd_ft": 20.0,
+          "top_elevation_navd_basis": "FOUNDATION PLAN 0'-0\" datum = +8.50 NAVD; +11'-6\" -> +20.00 NAVD (computed)",
+          "level_table_match": "no exact row (+20.00 NAVD sits between T.O. TRUSS @ GARAGE +18.17 and B.O. TRUSS @ MAIN ROOF +20.50) — level is defined by this schedule, not the plan level table",
+          "reinforcement": "#4 at 10\" o.c. max each way at mid-depth",
+          "comments": "1 1/2\" top & bottom clear cover",
+          "schedule": "S-1.2 CONCRETE FLOOR SCHEDULE",
+          "element_role": "elevated floor slab"
+        }
+      ]
+    },
+    "foundation_schedule": {
+      "source": "S-1.1 page 2, word-position reconstruction",
+      "rows": [
+        { "mark": "CF12", "type": "CONTINUOUS FOOTING", "width_in": 12, "depth_in": 12, "reinforcement": "(2) #5 continuous and #5 transverse at 12\" o.c. max at bottom" },
+        { "mark": "CF24", "type": "STEM", "width_in": 24, "depth_in": 16, "reinforcement": "(3) #5 continuous and #5 transverse at 12\" o.c. max at bottom" },
+        { "mark": "F24", "type": "PAD", "width_in": 24, "depth_in": 12, "reinforcement": "(3) #5 each way at bottom" },
+        { "mark": "F36", "type": "PAD", "width_in": 36, "depth_in": 12, "reinforcement": "(3) #5 each way at bottom" },
+        { "mark": "F42", "type": "PAD", "width_in": 42, "depth_in": 16, "reinforcement": "(4) #5 each way at bottom" },
+        { "mark": "F48", "type": "PAD", "width_in": 48, "depth_in": 16, "reinforcement": "(5) #5 each way at top/bottom" },
+        { "mark": "F54", "type": "PAD", "width_in": 54, "depth_in": 12, "reinforcement": "(4) #5 each way at bottom" }
+      ],
+      "design_note": "footings designed for 3000 psf soil bearing; bear on prepared natural soil"
+    },
+    "beam_schedule": {
+      "source": "S-1.2 page 3 (+ repeated on S-1.3 page 4), word-position reconstruction",
+      "rows": [
+        { "mark": "CB812", "size": "8\"x12\"", "reinf_type": "A", "top": "(2) #5", "middle": "-", "bottom": "(2) #5", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB816", "size": "8\"x16\"", "reinf_type": "A", "top": "(2) #5", "middle": "-", "bottom": "(2) #5", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB818", "size": "8\"x18\"", "reinf_type": "A", "top": "(2) #5", "middle": "-", "bottom": "(2) #5", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB818A", "size": "8\"x18\"", "reinf_type": "F", "top": "(2/2) #6", "middle": "-", "bottom": "(2/2) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB818B", "size": "8\"x18\"", "reinf_type": "A", "top": "(2) #5", "middle": "-", "bottom": "(2) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB824A", "size": "8\"x24\"", "reinf_type": "D", "top": "(2) #5", "middle": "(2) #5", "bottom": "(2/2) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB848", "size": "8\"x48\"", "reinf_type": "C", "top": "(2) #5", "middle": "(6) #5", "bottom": "(2) #5", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB853", "size": "8\"x53\"", "reinf_type": "C", "top": "(2) #5", "middle": "(6) #5", "bottom": "(2) #5", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB854", "size": "8\"x54\"", "reinf_type": "C", "top": "(2) #5", "middle": "(6) #5", "bottom": "(2) #6", "stirrups": "#3 tie bars at 6\" o.c." },
+        { "mark": "CB1824", "size": "18\"x24\"", "reinf_type": "E", "top": "(4) #5", "middle": "(2) #5", "bottom": "(4) #5", "stirrups": "#3 tie bars at 9\" o.c." }
+      ]
+    }
+  },
+  "member_designators_observed": {
+    "note": "occurrence counts from regex over full text layer; approximate — plan callout extraction pending",
+    "tie_beams": { "TB812": 21, "TB824": 38, "TB853": 3, "TB816": 1 },
+    "tb816_caveat": "TB816's single occurrence is the S-2.1 detail title 'CONCRETE TIE BEAM (TB816) SEE SCHED. FOR SIZE AND REINF.' — not confirmed as a plan callout",
+    "beams": { "CB853": 9, "CB854": 4, "CB848": 3, "CB812": 6, "CB816": 2, "CB818": 2, "CB824A": "present in plan callouts (uplift 3650 lbs adjacent on S-1.2) and schedule" },
+    "columns": { "C816": 11, "C817": 3, "C812": 3, "C818": 2, "C826": 2, "C836": 2 },
+    "removed_false_positives": {
+      "C270": "ASTM C270 (mortar) in S-0.0 notes",
+      "C476": "ASTM C476 (grout) in S-0.0 notes",
+      "C404": "ASTM C404 (grout aggregate) in S-0.0 notes"
+    },
+    "steel": ["W16X26", "HSS6X8X3/8"],
+    "joist_zones": [{ "description": "18\" deep wood trusses @ 16\" o.c. max", "tier_hint": "simple_zone" }],
+    "walls": [{ "description": "8\" reinforced CMU w/ #5 vertical @ 24\" o.c. max, TB812 tie beam at top", "hatch_based": true }],
+    "connectors": ["Simpson DETA20", "Simpson HTS20", "Simpson HETA20", "Simpson HUS210 (uplift values noted on plans)"]
+  },
+  "grids": {
+    "letters": ["A", "B", "C", "D", "E"],
+    "numbers": ["1", "2", "3", "4", "5"],
+    "verified": "visual (S-1.2)"
+  },
+  "benchmark_class_coverage": {
+    "column": { "present": true, "concrete": true, "steel_hss": true },
+    "beam": { "present": true, "concrete": true, "tie": true, "steel": true },
+    "joist_zone": { "present": true, "wood_truss": true },
+    "slab": { "present": true },
+    "footing": { "present": true, "continuous": true, "stem": true, "pad": true },
+    "wall": { "present": true, "cmu": true },
+    "brace": { "present": false },
+    "curved_element": { "present": false },
+    "raster_or_ocr_sheet": { "present": false }
+  }
+}
