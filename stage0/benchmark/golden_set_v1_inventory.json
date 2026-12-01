@@ -87,11 +87,15 @@
           "thickness_ft_in": "0' - 5\"",
           "thickness_in": 5,
           "top_elevation_ft": "11' - 6\"",
+          "elevation_basis": "top_of_concrete",
+          "elevation_basis_verified": "user confirmation: the 11'-6\" TOP ELEVATION is measured to top of slab",
+          "top_elevation_navd_ft": 20.0,
+          "top_elevation_navd_basis": "FOUNDATION PLAN 0'-0\" datum = +8.50 NAVD; +11'-6\" -> +20.00 NAVD (computed)",
+          "level_table_match": "no exact row (+20.00 NAVD sits between T.O. TRUSS @ GARAGE +18.17 and B.O. TRUSS @ MAIN ROOF +20.50) — level is defined by this schedule, not the plan level table",
           "reinforcement": "#4 at 10\" o.c. max each way at mid-depth",
           "comments": "1 1/2\" top & bottom clear cover",
           "schedule": "S-1.2 CONCRETE FLOOR SCHEDULE",
-          "element_role": "elevated floor slab",
-          "open_question": "Datum basis of TOP ELEVATION 11'-6\" is unstated on the schedule. If relative to the FOUNDATION PLAN 0'-0\" datum (+8.50 NAVD), top = +20.00 NAVD — which matches NO row of the plan level table (nearest: B.O. TRUSS @ MAIN ROOF +20.50, T.O. TRUSS @ GARAGE +18.17). Needs cross-sheet confirmation against sections/elevations. This is the set's first live cross-sheet corroboration test case."
+          "element_role": "elevated floor slab"
         }
       ]
     },
