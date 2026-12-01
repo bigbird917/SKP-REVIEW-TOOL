@@ -35,10 +35,23 @@ Simpson DETA20/HTS20/HETA20 callouts with uplift values (e.g. 1682 lbs) appear o
 ## Verified extraction summary (from text + visual inspection)
 
 - Sheets S-0.0 → S-4.1 as indexed in the inventory JSON.
-- Column schedule: C812/C816/C818/C826/C836/C1024 (8"×12" → 10"×24").
-- Beam schedule: CB812→CB854; tie beams TB812/TB816/TB824/TB853; unscheduled default per notes: min 8"×12" with 2-#5 T&B, #3 ties.
-- Foundation: continuous CF12/CF24; pads F24/F36/F42/F54; 3000 psf soil bearing noted.
-- Slabs: CS-4, CS-6.
-- Steel: W16X26 beam, HSS6X8X3 column, 12"×8"×3/8" embed plates.
+- Column schedule (word-position reconstruction): C812, C816, C817, C818, C826, C836, C1824 — with per-mark vertical bars and tie spacing captured.
+- Beam schedule: CB812, CB816, CB818, CB818A, CB818B, CB824A, CB848, CB853, CB854, CB1824; tie beams TB812/TB816/TB824/TB853; unscheduled default per notes: min 8"×12" with 2-#5 T&B, #3 ties.
+- Foundation: continuous CF12 (12"×12"), stem CF24 (24"×16"), pads F24/F36/F42/F48/F54; 3000 psf soil bearing noted.
+- Slabs: CS-4, CS-6 (slab schedule) and CS-5 (concrete floor schedule, S-1.2).
+- Steel: W16X26 beam, HSS6X8X3/8 column, 12"×8"×3/8" embed plates.
 - Walls: 8" CMU, #5 vertical @ 24" o.c. max, TB812 at top; hatch-coded wall legend.
 - Trusses: 18" deep wood trusses @ 16" o.c. max; joist zones at Simple tier, individual layout at Middle.
+
+### First-pass discrepancy audit (2026-12-01, machine-resolved)
+
+Six inventory errors were found and corrected before human verification began; each is logged in `corrections_log` in the JSON:
+
+1. **C1024 never existed** — a visual-sheet misread of **C1824** (24"×18", (10)#6, #3 @ 12" o.c.), which was missing from the schedule capture.
+2. **C817 was missing** from the schedule capture (8"×17", (6)#5) despite appearing as a plan callout.
+3. **C270 / C476 / C404 were regex false positives** — ASTM standards in the S-0.0 general notes (mortar, grout, grout aggregate), not column callouts.
+4. **F48 pad was missing** from the foundation schedule (48"×16", (5)#5 top/bottom).
+5. **Bare CB824 does not exist** — the schedule carries CB824A only; **CB1824** (18"×24") was missing.
+6. **HSS6X8X3 was truncated** — full designation HSS6X8X3/8.
+
+Lesson applied to the engine: single-method extraction (visual model OR regex OR table read) is insufficient — the schedule rows were only trustworthy after word-position reconstruction across the table region, which is exactly the cross-check the Interpretation Engine must perform between its own extraction passes.
