@@ -1,0 +1,36 @@
+{
+  "gate_passed": true,
+  "gates": {
+    "all_specimens_correct": true,
+    "faked_fraction_zero": true,
+    "score_non_decreasing": true
+  },
+  "metrics": {
+    "correct": 1,
+    "f1": 1.0,
+    "faked_fraction": 0.0,
+    "guessed": 0,
+    "missed": 0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "score": 1.0,
+    "spurious": 0,
+    "wrong": 0
+  },
+  "run": {
+    "brain_version": "1.0.0",
+    "element_count": 42,
+    "engine_version": "0.1.0",
+    "golden_key_version": "0.1.0-seed",
+    "ir_version": "0.1.0",
+    "source_file": "stage0/benchmark/source/251120-STRUCT-R26-261029.pdf",
+    "source_sha256": "2e0e284f286ee1ab42374d9d53389c2ae82f3f95abf982af0bd06dc897a7568e"
+  },
+  "verdicts": [
+    {
+      "detail": "all scored properties within contract",
+      "specimen_id": "CS-5",
+      "verdict": "correct"
+    }
+  ]
+}

@@ -1,0 +1,2458 @@
+{
+  "brain_version": "1.0.0",
+  "elements": [
+    {
+      "confidence": "high",
+      "element_id": "00f3416f-c996-5fc6-ade7-2bf5c3f8ad81",
+      "flags": [
+        {
+          "flag_id": "ba12c7f7-e6c8-58fc-b736-ce2d48ad1fda",
+          "message": "CF24: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CF24",
+      "member": {
+        "depth_in": 16.0,
+        "foundation_type": "STEM",
+        "reinforcement": "AT 12\" O.C. MAX AT BOTTOM",
+        "size_basis": "read_from_plan",
+        "width_in": 24.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:foundation_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "footing"
+    },
+    {
+      "confidence": "high",
+      "element_id": "0202ad15-c1d2-5c89-a329-4343c4770632",
+      "flags": [
+        {
+          "flag_id": "9384459a-81d2-5f39-89ae-08e6f60ddd83",
+          "message": "CB854: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB854",
+      "member": {
+        "depth_in": 54.0,
+        "size": "8\"X54\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "073e3a3e-659f-5926-aa28-789dd2997a5d",
+      "flags": [
+        {
+          "flag_id": "7ccf4ff9-7f9e-55ba-91df-bf2ce1924737",
+          "message": "TB853: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "TB853",
+      "member": {
+        "depth_in": 53.0,
+        "size": "8\"X53\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "10a10175-0b9e-5496-a4f5-da9d7ae3ba0c",
+      "flags": [
+        {
+          "flag_id": "9384459a-81d2-5f39-89ae-08e6f60ddd83",
+          "message": "CB854: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB854",
+      "member": {
+        "depth_in": 54.0,
+        "size": "8\"X54\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "142e512c-21c9-55f8-8c45-51e34b0616cb",
+      "flags": [
+        {
+          "flag_id": "96212624-c175-5868-83da-92f0da90a77c",
+          "message": "CB818A: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB818A",
+      "member": {
+        "depth_in": 18.0,
+        "size": "8\"X18\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "175a5da0-824d-5fe7-a480-c2501711e3a1",
+      "flags": [
+        {
+          "flag_id": "62898fe7-cea9-5b91-a960-841e58f616f3",
+          "message": "F54: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "F54",
+      "member": {
+        "depth_in": 12.0,
+        "foundation_type": "PAD",
+        "reinforcement": "#5 EACH WAY AT BOTTOM",
+        "size_basis": "read_from_plan",
+        "width_in": 54.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:foundation_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "footing"
+    },
+    {
+      "confidence": "high",
+      "element_id": "1be12162-9e1a-5d63-92b4-0d565aff8540",
+      "flags": [
+        {
+          "flag_id": "ba82d391-7f01-57b1-9690-ff7526a5fd7d",
+          "message": "F24: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "F24",
+      "member": {
+        "depth_in": 12.0,
+        "foundation_type": "PAD",
+        "reinforcement": "#5 EACH WAY AT BOTTOM",
+        "size_basis": "read_from_plan",
+        "width_in": 24.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:foundation_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "footing"
+    },
+    {
+      "confidence": "high",
+      "element_id": "1ebb38ca-83d5-54e4-a9c8-0f8658bdc0c4",
+      "flags": [
+        {
+          "flag_id": "7dcaa503-2472-57f0-a568-e341eafd8548",
+          "message": "F36: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "F36",
+      "member": {
+        "depth_in": 12.0,
+        "foundation_type": "PAD",
+        "reinforcement": "#5 EACH WAY AT BOTTOM",
+        "size_basis": "read_from_plan",
+        "width_in": 36.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:foundation_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "footing"
+    },
+    {
+      "confidence": "high",
+      "element_id": "1f8b3b77-f999-59c6-8a33-06976b092fc1",
+      "flags": [
+        {
+          "flag_id": "379f5c0b-5379-5da5-9b33-15bbdb805eb9",
+          "message": "CB824A: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB824A",
+      "member": {
+        "depth_in": 24.0,
+        "size": "8\"X24\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "2007b11a-43cf-51e5-9705-19370152a389",
+      "flags": [
+        {
+          "flag_id": "8928e333-9e52-5b37-8cea-4e093fef1780",
+          "message": "C826: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "C826",
+      "member": {
+        "depth_in": 26.0,
+        "reinf_type": "2",
+        "size_basis": "read_from_plan",
+        "stirrups": "#3 TIE BARS AT 6\" O.C.",
+        "vertical_bars": "(6) #6 BARS",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:column_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "column"
+    },
+    {
+      "confidence": "high",
+      "element_id": "3b2f10c0-fbda-51e5-81a0-ab9b8c3faa91",
+      "flags": [
+        {
+          "flag_id": "13bcee31-1fef-56fa-870f-7309ebd0064d",
+          "message": "CB848: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB848",
+      "member": {
+        "depth_in": 48.0,
+        "size": "8\"X48\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "3d8100ca-ba69-5583-8020-034e52d52e50",
+      "flags": [
+        {
+          "flag_id": "066d6198-0f76-507f-a3c9-f1c8e025fe90",
+          "message": "C836: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "C836",
+      "member": {
+        "depth_in": 36.0,
+        "reinf_type": "3",
+        "size_basis": "read_from_plan",
+        "stirrups": "#3 TIE BARS AT 6\" O.C.",
+        "vertical_bars": "(6) #6 BARS",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:column_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "column"
+    },
+    {
+      "confidence": "high",
+      "element_id": "4f034981-5d04-501b-86dc-fd7d6e0410c4",
+      "flags": [
+        {
+          "flag_id": "7ee83811-91a8-5720-aa02-1c3fed37ef7d",
+          "message": "CB818B: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB818B",
+      "member": {
+        "depth_in": 18.0,
+        "size": "8\"X18\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "5dad1e5e-d4d9-5bcf-b488-523102703254",
+      "flags": [
+        {
+          "flag_id": "11daf6ac-caf1-58bb-bfd9-d773222d7aa8",
+          "message": "C1824: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "C1824",
+      "member": {
+        "depth_in": 18.0,
+        "reinf_type": "3",
+        "size_basis": "read_from_plan",
+        "stirrups": "#3 TIE BARS AT 12\" O.C.",
+        "vertical_bars": "(10) #6 BARS",
+        "width_in": 24.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:column_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "column"
+    },
+    {
+      "confidence": "high",
+      "element_id": "5f63380d-2362-52f7-97ca-a6ff34bea218",
+      "flags": [
+        {
+          "flag_id": "d80ca310-6996-5585-a5e2-3a7bc9720a0b",
+          "message": "TB812: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "TB812",
+      "member": {
+        "depth_in": 12.0,
+        "size": "8\"X12\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "639a5084-56aa-589a-966a-23cfd8476921",
+      "flags": [
+        {
+          "flag_id": "3e93e330-8c2c-50b3-92ca-1989469674a0",
+          "message": "TB824: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "TB824",
+      "member": {
+        "depth_in": 24.0,
+        "size": "8\"X24\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "680582d9-b8d7-579e-ab57-3b0e70b1a145",
+      "flags": [
+        {
+          "flag_id": "13bcee31-1fef-56fa-870f-7309ebd0064d",
+          "message": "CB848: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB848",
+      "member": {
+        "depth_in": 48.0,
+        "size": "8\"X48\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "6a17aede-bf85-5d02-bcc3-db81e9d166a1",
+      "flags": [
+        {
+          "flag_id": "5fdc7c88-f6a3-52a5-abc7-58e291d62ecd",
+          "message": "CB1824: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB1824",
+      "member": {
+        "depth_in": 24.0,
+        "size": "18\"X24\"",
+        "size_basis": "read_from_plan",
+        "width_in": 18.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "6bf33dd5-18b9-5b76-8644-151cb1874950",
+      "flags": [
+        {
+          "flag_id": "5db8e5a2-791b-51c9-a2fa-40a5afbd4523",
+          "message": "CB816: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB816",
+      "member": {
+        "depth_in": 16.0,
+        "size": "8\"X16\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "6d487352-d7f8-5bd2-b115-7e3c5009236c",
+      "flags": [
+        {
+          "flag_id": "5db8e5a2-791b-51c9-a2fa-40a5afbd4523",
+          "message": "CB816: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB816",
+      "member": {
+        "depth_in": 16.0,
+        "size": "8\"X16\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "85152fca-0b81-5ba2-8dae-6de03485386b",
+      "flags": [
+        {
+          "flag_id": "379f5c0b-5379-5da5-9b33-15bbdb805eb9",
+          "message": "CB824A: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB824A",
+      "member": {
+        "depth_in": 24.0,
+        "size": "8\"X24\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "8754f477-8308-5b45-9860-92603be7ca7e",
+      "flags": [
+        {
+          "flag_id": "90cbd28e-726e-55fe-92c6-d9730d87bb2a",
+          "message": "CB818: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB818",
+      "member": {
+        "depth_in": 18.0,
+        "size": "8\"X18\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "904a0c90-66fc-52fe-beb4-9715110db68e",
+      "flags": [
+        {
+          "flag_id": "90cbd28e-726e-55fe-92c6-d9730d87bb2a",
+          "message": "CB818: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB818",
+      "member": {
+        "depth_in": 18.0,
+        "size": "8\"X18\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "9103bf4a-43d6-507d-818e-28856b21c90f",
+      "flags": [
+        {
+          "flag_id": "d22656c6-ad62-517f-88c3-a653847ffb76",
+          "message": "CS-4: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CS-4",
+      "member": {
+        "size_basis": "read_from_plan",
+        "thickness_in": 4.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:slab_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "slab"
+    },
+    {
+      "confidence": "high",
+      "element_id": "9bf80ced-3236-50ec-9cfe-3335d7c037bf",
+      "flags": [
+        {
+          "flag_id": "9742e7ec-9cd6-5a0b-9a38-11ff090e7561",
+          "message": "C812: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "C812",
+      "member": {
+        "depth_in": 12.0,
+        "reinf_type": "1",
+        "size_basis": "read_from_plan",
+        "stirrups": "#3 TIE BARS AT 6\" O.C.",
+        "vertical_bars": "(4) #6 BARS",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:column_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "column"
+    },
+    {
+      "confidence": "high",
+      "element_id": "a41b7c5f-6817-5949-8064-27ccb2675d08",
+      "flags": [
+        {
+          "flag_id": "72382b54-7383-5275-87ee-a1c21909fa6a",
+          "message": "CB812: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB812",
+      "member": {
+        "depth_in": 12.0,
+        "size": "8\"X12\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "a4f75c34-94d3-5ea7-a5ac-e6f69640d75e",
+      "flags": [
+        {
+          "flag_id": "0b80b201-fc37-568b-bbe9-426dff26926e",
+          "message": "F48: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "F48",
+      "member": {
+        "depth_in": 16.0,
+        "foundation_type": "PAD",
+        "reinforcement": "#5 EACH WAY AT TOP/BOTTOM",
+        "size_basis": "read_from_plan",
+        "width_in": 48.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:foundation_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "footing"
+    },
+    {
+      "confidence": "high",
+      "element_id": "aa192ea0-52d8-5f87-a937-65bdc9bbddf2",
+      "flags": [
+        {
+          "flag_id": "96212624-c175-5868-83da-92f0da90a77c",
+          "message": "CB818A: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB818A",
+      "member": {
+        "depth_in": 18.0,
+        "size": "8\"X18\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "b7f46ee7-abaf-5d06-b929-b62c37e59d61",
+      "flags": [
+        {
+          "flag_id": "7fcedd1b-b70b-58bc-88c8-6353c98ebe50",
+          "message": "C818: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "C818",
+      "member": {
+        "depth_in": 18.0,
+        "reinf_type": "2",
+        "size_basis": "read_from_plan",
+        "stirrups": "#3 TIE BARS AT 6\" O.C.",
+        "vertical_bars": "(4) #6 BARS",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:column_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "column"
+    },
+    {
+      "confidence": "high",
+      "element_id": "cb04e72d-1549-58cb-8c59-e008496e447d",
+      "flags": [
+        {
+          "flag_id": "7ee83811-91a8-5720-aa02-1c3fed37ef7d",
+          "message": "CB818B: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB818B",
+      "member": {
+        "depth_in": 18.0,
+        "size": "8\"X18\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "ce338029-9ec9-5c92-96f0-72ff0746648f",
+      "flags": [],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "stated_dimension",
+        "confidence": "high",
+        "elevation_basis": "top_of_concrete",
+        "level_table_match": "none",
+        "navd_ft": 20.0,
+        "resolved_mm": 3505.2,
+        "rule_order": [
+          "stated_dimension"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "draft",
+      "mark": "CS-5",
+      "member": {
+        "size_basis": "read_from_plan",
+        "thickness_in": 5.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:floor_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:stated_dimension",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "level_table_navd",
+            "shelf": "project_memory"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "slab"
+    },
+    {
+      "confidence": "high",
+      "element_id": "d7eabe05-323b-5dfc-ba91-cb4226b6827b",
+      "flags": [
+        {
+          "flag_id": "1908f459-75ef-59d9-89c5-8bf696ccaedc",
+          "message": "C817: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "C817",
+      "member": {
+        "depth_in": 17.0,
+        "reinf_type": "2",
+        "size_basis": "read_from_plan",
+        "stirrups": "#3 TIE BARS AT 6\" O.C.",
+        "vertical_bars": "(6) #5 BARS",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:column_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "column"
+    },
+    {
+      "confidence": "high",
+      "element_id": "d81173d9-e816-5d7b-930a-a9f6e1bccfe7",
+      "flags": [
+        {
+          "flag_id": "5f9218e7-fdec-54c2-96ea-531552f96c1f",
+          "message": "F42: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "F42",
+      "member": {
+        "depth_in": 16.0,
+        "foundation_type": "PAD",
+        "reinforcement": "#5 EACH WAY AT BOTTOM",
+        "size_basis": "read_from_plan",
+        "width_in": 42.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:foundation_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "footing"
+    },
+    {
+      "confidence": "high",
+      "element_id": "d9b3e201-04bf-5d80-b902-88096a2368dd",
+      "flags": [
+        {
+          "flag_id": "3e93e330-8c2c-50b3-92ca-1989469674a0",
+          "message": "TB824: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "TB824",
+      "member": {
+        "depth_in": 24.0,
+        "size": "8\"X24\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "e5001187-6720-57f8-91ac-b6406aa5bfc8",
+      "flags": [
+        {
+          "flag_id": "7ccf4ff9-7f9e-55ba-91df-bf2ce1924737",
+          "message": "TB853: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "TB853",
+      "member": {
+        "depth_in": 53.0,
+        "size": "8\"X53\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "e644ad70-bb85-5548-ab8b-3abbea2b5be8",
+      "flags": [
+        {
+          "flag_id": "870002ab-f81f-54b9-b310-0956d72d7547",
+          "message": "CB853: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB853",
+      "member": {
+        "depth_in": 53.0,
+        "size": "8\"X53\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "f104afe4-f086-594d-a531-3808ef93aa61",
+      "flags": [
+        {
+          "flag_id": "c01c2eee-d9d2-5ef6-a897-16526c83c2a1",
+          "message": "C816: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "C816",
+      "member": {
+        "depth_in": 16.0,
+        "reinf_type": "1",
+        "size_basis": "read_from_plan",
+        "stirrups": "#3 TIE BARS AT 6\" O.C.",
+        "vertical_bars": "(4) #6 BARS",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:column_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "column"
+    },
+    {
+      "confidence": "high",
+      "element_id": "f5ec1260-ce8d-5b8a-b464-e935d1107d7a",
+      "flags": [
+        {
+          "flag_id": "0e5e92d0-5a39-5fe8-b896-3014b7f485f8",
+          "message": "CS-6: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CS-6",
+      "member": {
+        "size_basis": "read_from_plan",
+        "thickness_in": 6.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:slab_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "slab"
+    },
+    {
+      "confidence": "high",
+      "element_id": "f638f0de-8040-55b7-93d1-bc4a49fd9b2f",
+      "flags": [
+        {
+          "flag_id": "870002ab-f81f-54b9-b310-0956d72d7547",
+          "message": "CB853: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB853",
+      "member": {
+        "depth_in": 53.0,
+        "size": "8\"X53\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "f80a4cc3-791d-58ea-b243-387a71c7524a",
+      "flags": [
+        {
+          "flag_id": "d80ca310-6996-5585-a5e2-3a7bc9720a0b",
+          "message": "TB812: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "TB812",
+      "member": {
+        "depth_in": 12.0,
+        "size": "8\"X12\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 3,
+            "sheet_id": "S-1.2"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "fb812835-60b2-5d22-82cc-91131553c36b",
+      "flags": [
+        {
+          "flag_id": "72382b54-7383-5275-87ee-a1c21909fa6a",
+          "message": "CB812: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CB812",
+      "member": {
+        "depth_in": 12.0,
+        "size": "8\"X12\"",
+        "size_basis": "read_from_plan",
+        "width_in": 8.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:beam_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 4,
+            "sheet_id": "S-1.3"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "beam"
+    },
+    {
+      "confidence": "high",
+      "element_id": "fc52aa23-2dc4-50b4-b701-75b3ac05e7ad",
+      "flags": [
+        {
+          "flag_id": "f5102fcb-8b39-5000-8868-2419171803fb",
+          "message": "CF12: no stated elevation on schedule; placement not yet interpreted",
+          "severity": "blocking",
+          "status": "open",
+          "type": "needs_input"
+        }
+      ],
+      "geometry_status": "unplaced_catalog",
+      "height": {
+        "applied": "needs_input",
+        "confidence": "low",
+        "elevation_basis": "undesignated",
+        "level_table_match": null,
+        "resolved_mm": null,
+        "rule_order": [
+          "needs_input"
+        ]
+      },
+      "level_id": null,
+      "lifecycle": "flagged",
+      "mark": "CF12",
+      "member": {
+        "depth_in": 12.0,
+        "foundation_type": "CONTINUOUS FOOTING",
+        "reinforcement": "AT 12\" O.C. MAX AT BOTTOM",
+        "size_basis": "read_from_plan",
+        "width_in": 12.0
+      },
+      "revision": 1,
+      "source": {
+        "rule_refs": [
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "mark_type_classification:foundation_schedule",
+            "shelf": "rule_library"
+          },
+          {
+            "brain_version": "1.0.0",
+            "rule_id": "height_rule:needs_input",
+            "shelf": "rule_library"
+          }
+        ],
+        "sheet_refs": [
+          {
+            "basis": "schedule",
+            "corroboration_rank": 1,
+            "page": 2,
+            "sheet_id": "S-1.1"
+          }
+        ]
+      },
+      "tier": "simple",
+      "type": "footing"
+    }
+  ],
+  "engine_version": "0.1.0",
+  "geometry_policy": "unplaced_catalog \u2014 schedule-derived elements carry no placement; geometry arrives with plan interpretation",
+  "ir_version": "0.1.0",
+  "revision": 1
+}
