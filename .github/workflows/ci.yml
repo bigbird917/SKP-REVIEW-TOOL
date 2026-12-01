@@ -42,6 +42,9 @@ jobs:
               sys.exit(1)
           PY
 
+      - name: Run scorer self-test
+        run: python3 stage0/benchmark/scorer_selftest.py
+
       - name: Required Stage 0 artifacts present
         run: |
           set -euo pipefail
