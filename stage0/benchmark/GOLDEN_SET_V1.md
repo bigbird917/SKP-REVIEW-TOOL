@@ -53,5 +53,8 @@ Six inventory errors were found and corrected before human verification began; e
 4. **F48 pad was missing** from the foundation schedule (48"×16", (5)#5 top/bottom).
 5. **Bare CB824 does not exist** — the schedule carries CB824A only; **CB1824** (18"×24") was missing.
 6. **HSS6X8X3 was truncated** — full designation HSS6X8X3/8.
+7. **CS-5 top elevation was wrong** — the schedule's columns are TAG | THICKNESS | TOP ELEVATION | REINFORCEMENT | COMMENTS; I had recorded the THICKNESS cell (0'-5") as the top elevation. Verified cell-by-cell by column x-position reconstruction plus a 3x-zoom visual crop: thickness 0'-5" (5"), **top elevation 11'-6"**, reinforcement #4 @ 10" o.c. each way mid-depth, 1½" top/bottom clear cover. The CS-4/CS-6 rows belong to S-1.1's slab-on-grade schedule; CS-5 is the elevated floor slab on S-1.2's concrete floor schedule — the only row in it.
+
+**Open corroboration question (the set's first live test case):** CS-5's TOP ELEVATION 11'-6" has no stated datum. If it's relative to the FOUNDATION PLAN 0'-0" datum (+8.50 NAVD), the slab top is +20.00 NAVD — which matches **no** row of the plan level table (nearest: B.O. TRUSS @ MAIN ROOF +20.50, T.O. TRUSS @ GARAGE +18.17). Either the section sheets resolve this, or the engine must raise a cross-sheet disagreement flag instead of guessing — which is precisely the behaviour the benchmark exists to enforce.
 
 Lesson applied to the engine: single-method extraction (visual model OR regex OR table read) is insufficient — the schedule rows were only trustworthy after word-position reconstruction across the table region, which is exactly the cross-check the Interpretation Engine must perform between its own extraction passes.

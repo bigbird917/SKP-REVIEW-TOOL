@@ -11,7 +11,8 @@
         "beam_schedule: removed non-existent bare CB824 (schedule has CB824A only); added missing CB1824 (18\" x 24\"); added per-mark reinforcement",
         "slab_schedule: added CS-5 from the concrete floor schedule on S-1.2; CS-4/CS-6 descriptions corrected to match schedule notes",
         "steel: HSS6X8X3 corrected to full designation HSS6X8X3/8",
-        "level_table: fixed FOUNDATION PLAN row field naming (elevation_mm_offset -> elevation_ft)"
+        "level_table: fixed FOUNDATION PLAN row field naming (elevation_mm_offset -> elevation_ft)",
+        "slab_schedule (second pass): CS-5 top_elevation_ft corrected from \"0' - 5\"\" (which is the THICKNESS cell) to \"11' - 6\"\"; row reconstructed cell-by-cell from column x-positions and confirmed visually at 3x zoom; CS-4/CS-6 identified as the S-1.1 slab-on-grade schedule vs CS-5 as the S-1.2 elevated-floor schedule; open question recorded on the 11'-6\" datum basis"
       ]
     }
   ],
@@ -77,11 +78,21 @@
       ]
     },
     "slab_schedule": {
-      "source": "S-1.1 page 2 (slab schedule) + S-1.2 page 3 (concrete floor schedule)",
+      "source": "S-1.1 page 2 (STRUCTURAL SLAB SCHEDULE, slab-on-grade) + S-1.2 page 3 (CONCRETE FLOOR SCHEDULE, elevated floor) — CS-5 verified cell-by-cell via column x-positions + 3x visual crop",
       "rows": [
-        { "mark": "CS-4", "thickness_in": 4, "reinforcement": "<varies>", "notes": "slab on grade, 10 mil vapor barrier" },
-        { "mark": "CS-6", "thickness_in": 6, "reinforcement": "6x6 W1.4xW1.4 W.W.F.", "notes": "slab on grade over treated compacted soil fill (95% modified proctor per ASTM D1557)" },
-        { "mark": "CS-5", "thickness_in": 5, "top_elevation_ft": "0' - 5\"", "reinforcement": "#4 at 10\" o.c. max each way at mid-depth", "notes": "1 1/2\" top & bottom clear cover; verify — read from concrete floor schedule on S-1.2" }
+        { "mark": "CS-4", "thickness_in": 4, "reinforcement": "<varies>", "notes": "slab on grade, 10 mil vapor barrier", "schedule": "S-1.1" },
+        { "mark": "CS-6", "thickness_in": 6, "reinforcement": "6x6 W1.4xW1.4 W.W.F.", "notes": "slab on grade over treated compacted soil fill (95% modified proctor per ASTM D1557)", "schedule": "S-1.1" },
+        {
+          "mark": "CS-5",
+          "thickness_ft_in": "0' - 5\"",
+          "thickness_in": 5,
+          "top_elevation_ft": "11' - 6\"",
+          "reinforcement": "#4 at 10\" o.c. max each way at mid-depth",
+          "comments": "1 1/2\" top & bottom clear cover",
+          "schedule": "S-1.2 CONCRETE FLOOR SCHEDULE",
+          "element_role": "elevated floor slab",
+          "open_question": "Datum basis of TOP ELEVATION 11'-6\" is unstated on the schedule. If relative to the FOUNDATION PLAN 0'-0\" datum (+8.50 NAVD), top = +20.00 NAVD — which matches NO row of the plan level table (nearest: B.O. TRUSS @ MAIN ROOF +20.50, T.O. TRUSS @ GARAGE +18.17). Needs cross-sheet confirmation against sections/elevations. This is the set's first live cross-sheet corroboration test case."
+        }
       ]
     },
     "foundation_schedule": {
